@@ -140,3 +140,7 @@ msgstr "Variant principal - Variant sense processar"
 msgctxt "view:product.configuration:"
 msgid "Raw variants configuration"
 msgstr "Configuració variants sense processar"
+
+msgctxt "model:product.product-product.raw_product,string:"
+msgid "Product - Product Raw Product"
+msgstr "Variant principal - Variant sense processar"

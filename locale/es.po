@@ -140,3 +140,7 @@ msgstr "Variante principal - Variante sin procesar"
 msgctxt "view:product.configuration:"
 msgid "Raw variants configuration"
 msgstr "Configuración variantes sin procesar"
+
+msgctxt "model:product.product-product.raw_product,string:"
+msgid "Product - Product Raw Product"
+msgstr "Variante principal - Variante sin procesar"
